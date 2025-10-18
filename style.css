@@ -1,0 +1,87 @@
+body {
+  font-family: 'Kantumruy', sans-serif;
+  background: #f0f3f7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+h1, h2, h3 { color: #2d3436; }
+
+.status-container, .admin-login {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  width: 340px;
+}
+
+.admin-login input, .route input {
+  width: 90%;
+  padding: 5px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.truck-container {
+  position: relative;
+  height: 80px;
+  margin-bottom: 15px;
+  overflow: hidden;
+  background: #dfe6e9;
+  border-radius: 10px;
+}
+
+.truck-container img {
+  position: absolute;
+  width: 80px;
+  top: 0;
+  left: 0;
+}
+
+.status {
+  font-size: 18px;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 10px;
+  color: white;
+  transition: 0.3s;
+}
+
+.in-transit { background: #f7b731; }
+.delivered { background: #20bf6b; }
+
+.buttons { display: flex; gap: 10px; justify-content: center; margin-bottom: 10px; }
+
+button {
+  background: #0984e3;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:disabled { background: #b2bec3; cursor: not-allowed; }
+button:hover:enabled { background: #74b9ff; }
+
+.counter { margin-top: 10px; font-size: 16px; font-weight: bold; color: #2d3436; }
+
+table { border-collapse: collapse; margin-top: 10px; }
+th { background-color: #0984e3; color: white; }
+td { background-color: #dfe6e9; }
+
+/* Mobile responsive */
+@media only screen and (max-width: 600px) {
+  body { padding: 10px; font-size: 14px; }
+  .status-container, .admin-login { width: 95%; padding: 15px; }
+  button { padding: 8px 10px; font-size: 14px; }
+  .truck-container { height: 60px; }
+  .truck-container img { width: 60px; }
+}

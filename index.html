@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ប្រព័ន្ធដឹកជញ្ជូន</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>ប្រព័ន្ធដឹកជញ្ជូន</h1>
+
+  <!-- Admin Login -->
+  <div id="adminLogin" class="admin-login">
+    <h2>Admin Login</h2>
+    <label>Username: <input type="text" id="adminUser"></label>
+    <label>Password: <input type="password" id="adminPass"></label>
+    <button id="loginBtn">Login</button>
+    <div id="loginMsg" style="color:red;margin-top:5px;"></div>
+  </div>
+
+  <!-- User Delivery Section -->
+  <div id="deliverySection" style="display:block;">
+    <div class="status-container">
+      <div class="route">
+        <label>ចេញពី: <input type="text" id="from" placeholder="បញ្ចូលទីតាំងចេញពី"></label>
+        <label>ទៅកាន់: <input type="text" id="to" placeholder="បញ្ចូលទីតាំងទៅកាន់"></label>
+      </div>
+
+      <div class="truck-container">
+        <img id="truck" src="https://cdn-icons-png.flaticon.com/512/1995/1995574.png" alt="truck">
+      </div>
+
+      <div id="status" class="status in-transit">ស្ថានភាព...</div>
+
+      <div class="buttons">
+        <button id="startBtn">ចាប់ផ្តើមដឹក</button>
+        <button id="arrivedBtn" disabled>បានដល់ទីតាំង</button>
+      </div>
+
+      <div id="counter" class="counter">ចំនួនដឹកសរុបថ្ងៃនេះ: 0</div>
+    </div>
+  </div>
+
+  <!-- Admin Dashboard -->
+  <div id="adminDashboard" style="display:none;">
+    <h2>Admin Dashboard</h2>
+    <p id="adminCounter">ចំនួនដឹកសរុបថ្ងៃនេះ: 0</p>
+    <h3>ជ្រើសខែសម្រាប់មើល History</h3>
+    <select id="monthSelect"></select>
+
+    <h3>History ដឹកជញ្ជូន</h3>
+    <table id="historyTable" border="1" cellpadding="5" style="width:100%; text-align:center;">
+      <thead>
+        <tr>
+          <th>ទីតាំងចេញពី</th>
+          <th>ទីតាំងទៅកាន់</th>
+          <th>ពេលចាប់ផ្តើម</th>
+          <th>ពេលបានដល់</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <h3>លុបទិន្នន័យ</h3>
+    <button id="deleteTodayBtn">លុបទិន្នន័យថ្ងៃនេះ</button>
+    <button id="deleteAllBtn">លុបទិន្នន័យទាំងអស់</button>
+
+    <button id="logoutBtn">Logout</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
